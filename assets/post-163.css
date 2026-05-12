@@ -1,0 +1,411 @@
+.elementor-163 .elementor-element.elementor-element-e701b6c {
+  --display: flex;
+  --flex-direction: column;
+  --container-widget-width: 100%;
+  --container-widget-height: initial;
+  --container-widget-flex-grow: 0;
+  --container-widget-align-self: initial;
+  --flex-wrap-mobile: wrap;
+  --gap: 0px 0px;
+  --row-gap: 0px;
+  --column-gap: 0px;
+  --margin-top: 0px;
+  --margin-bottom: 0px;
+  --margin-left: 0px;
+  --margin-right: 0px;
+  --padding-top: 0px;
+  --padding-bottom: 0px;
+  --padding-left: 0px;
+  --padding-right: 0px;
+}
+
+.elementor-theme-builder-content-area {
+  height: 400px;
+}
+
+.elementor-location-header:before,
+.elementor-location-footer:before {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Start custom CSS for html, class: .elementor-element-ffea359 */
+/* =========================================
+   PC 베이스 스타일 (기존 광활한 디자인 유지)
+   ========================================= */
+.zenith-premium-footer {
+  width: 100%;
+  /* 기존 배경 이미지 제거 후 푸르지오 다크그린 적용 */
+  background-image: none;
+  background-color: #004b43;
+  background-size: cover;
+  background-position: center;
+  padding: 50px 0 60px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.zenith-premium-footer * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+.zenith-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* 상단 요소 */
+.zenith-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.zenith-gnb-wrap {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.zenith-gnb {
+  display: flex;
+  gap: 40px;
+}
+
+.zenith-gnb a {
+  color: #D1D8DD;
+  font-size: 15px;
+  font-weight: 300;
+  transition: color 0.3s ease;
+}
+
+.zenith-gnb a:hover {
+  color: #FFFFFF;
+}
+
+/* PC에서는 전화 버튼 숨김 (하단에 큰 번호가 있으므로) */
+.glass-phone-btn {
+  display: none;
+}
+
+.zenith-top-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* 슬로건 (골드 이펙트 유지) */
+.gaon-slogan {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  background: linear-gradient(110deg, #9C7D41 0%, #F5DEB3 40%, #FFFFFF 50%, #F5DEB3 60%, #9C7D41 100%);
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: 0 0 12px rgba(245, 222, 179, 0.25);
+  animation: elegantShine 5s linear infinite;
+  word-break: keep-all;
+}
+
+@keyframes elegantShine {
+  to {
+    background-position: -200% center;
+  }
+}
+
+/* 패밀리사이트 */
+.glass-family-site {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: #FFFFFF;
+  padding: 10px 15px;
+  font-size: 13px;
+  outline: none;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: none !important;
+  cursor: pointer;
+  width: 160px;
+  border-radius: 0;
+}
+
+.glass-family-site option {
+  background: #004b43;
+  color: #FFF;
+}
+
+/* 배경 푸르지오로 변경 */
+.zenith-horizontal-line {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.1);
+  margin-bottom: 40px;
+}
+
+/* 하단 요소 PC 레이아웃 (Flex) */
+.zenith-bottom-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.zenith-logo {
+  display: flex;
+  align-items: center;
+  padding-right: 10px;
+}
+
+.zenith-logo img {
+  max-width: 220px;
+  width: 100%;
+}
+
+.zenith-vertical-line {
+  width: 1px;
+  background-color: rgba(255, 255, 255, 0.15);
+  margin: 10px 50px;
+}
+
+/* 텍스트 디테일 */
+.zenith-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.company-text {
+  margin-bottom: 15px;
+}
+
+.company-title {
+  display: block;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.company-line {
+  display: block;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #a4b9b6;
+}
+
+/* 푸르지오 에메랄드 톤 적용 */
+.highlight-label {
+  color: #FFFFFF;
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.disclaimer-text {
+  margin-bottom: 25px;
+}
+
+.disclaimer-line {
+  display: block;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #8ba5a1;
+}
+
+.copyright-text {
+  font-size: 13px;
+  color: #749691;
+  text-transform: uppercase;
+}
+
+.zenith-cs {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  padding-left: 40px;
+  text-align: right;
+}
+
+.zenith-cs h2 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 8px;
+  white-space: nowrap;
+}
+
+.zenith-cs p {
+  font-size: 15px;
+  color: #a4b9b6;
+}
+
+/* 패밀리사이트 그룹 라벨(optgroup) */
+.glass-family-site optgroup {
+  background-color: #004b43;
+  /* 푸르지오 딥그린 */
+  color: #D4AF37;
+  font-weight: 600;
+}
+
+
+/* =========================================
+   모바일 최적화 (Fold 5 & 스마트폰 정밀 통제)
+   ========================================= */
+@media (max-width: 768px) {
+  .zenith-container {
+    padding: 0 15px;
+    overflow-x: hidden;
+  }
+
+  .zenith-top-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  /* GNB 메뉴와 전화 아이콘 배치 */
+  .zenith-gnb-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .zenith-gnb {
+    width: auto;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .zenith-gnb a {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.8px;
+  }
+
+  /* 모바일 전화 아이콘 활성화 */
+  .glass-phone-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 4px;
+    background: transparent;
+    transition: background 0.3s;
+  }
+
+  .glass-phone-btn svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .glass-phone-btn:active {
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  .zenith-top-right {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .gaon-slogan {
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .glass-family-site {
+    width: 100%;
+  }
+
+  /* 모바일에서 전화번호 및 운영시간 완전 숨김 */
+  .zenith-cs {
+    display: none !important;
+  }
+
+  /* CS 숨김에 따른 하단 레이아웃 단순화 및 재정렬 */
+  .zenith-bottom-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .zenith-vertical-line {
+    display: none;
+  }
+
+  /* 로고 좌측 정렬 및 사이즈 유지 */
+  .zenith-logo {
+    padding: 0;
+    justify-content: flex-start;
+  }
+
+  .zenith-logo img {
+    max-width: 110px;
+  }
+
+  .zenith-info {
+    width: 100%;
+  }
+
+  /* 텍스트 1줄 고정 & 폴드 5 우측 여백 확보 */
+  .company-title {
+    font-size: 13px;
+    margin-bottom: 12px;
+  }
+
+  /* 💡 오류 수정: 모바일 텍스트 튀어나감 방지를 위해 nowrap을 normal로 허용 */
+  .company-line,
+  .disclaimer-line,
+  .copyright-text {
+    white-space: normal !important;
+    word-break: keep-all;
+  }
+
+  .company-line {
+    font-size: 9px;
+    line-height: 1.7;
+    letter-spacing: -0.6px;
+  }
+
+  .highlight-label {
+    font-size: 9px;
+  }
+
+  .company-line.line-3 {
+    font-size: 8px;
+    letter-spacing: -0.7px;
+  }
+
+  .disclaimer-text {
+    margin-bottom: 15px;
+  }
+
+  .disclaimer-line {
+    font-size: 8.5px;
+    line-height: 1.6;
+    letter-spacing: -0.7px;
+  }
+
+  .copyright-text {
+    font-size: 8px;
+    letter-spacing: -0.3px;
+  }
+}
+
+/* End custom CSS */
